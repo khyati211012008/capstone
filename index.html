@@ -5,28 +5,122 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>vistream - video threads website</title>
     
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
     <link rel="stylesheet"  href="style.css">
 </head>
 <body>
-    <nav>
-        <h1 class="logo">Vistream</h1> 
-        <input placeholder="Search Vistream">
-        <div class="profile">
-            
+        <div class="container">
+            <aside class="sidebar">
+                <div class="sidebar-header">
+                    <i class="ph ph-video-camera"></i>
+                    <h1>Vistream</h1>
+                </div>
+                <nav>
+                    <a href="index.html" class="active">
+                        <i class="ph ph-house"></i>
+                        <span>Home</span>
+                    </a>
+                    <a href="pages/popular.html">
+                        <i class="ph ph-fire"></i>
+                        <span>Popular</span>
+                    </a>
+                    <a href="#">
+                        <i class="ph ph-clock-counter-clockwise"></i>
+                        <span>Recents</span>
+                    </a>
+                    <a href="#">
+                        <i class="ph ph-bookmark-simple"></i>
+                        <span>Saved</span>
+                    </a>
+                </nav>
+                <div class="sidebar-footer">
+                    <p>&copy; 2025 Vistream</p>
+                    <p class="footer-tagline">Video threads for creators</p>
+                </div>
+            </aside>
+            <main class="main">
+                <header class="navbar">
+                    <div class="search-bar">
+                        <i class="ph ph-magnifying-glass"></i>
+                        <input type="text" placeholder="Search Vistream">
+                    </div>
+                    <div class="navbar-actions">
+                        <button class="support-btn" title="Support">
+                            <i class="ph ph-question"></i>
+                        </button>
+                        <a href="pages/profile.html" class="profile-btn" title="Profile">
+                            <img src="https://cdn.pixabay.com/photo/2015/10/05/22/37/blank-profile-picture-973460_1280.png" alt="profile">
+                        </a>
+                    </div>
+                </header>
+                <div class="filter-bar">
+                    <div class="filter-card active">
+                        <i class="ph ph-star"></i>
+                        <span>All</span>
+                    </div>
+                    <div class="filter-card">
+                        <i class="ph ph-video"></i>
+                        <span>Tutorials</span>
+                    </div>
+                    <div class="filter-card">
+                        <i class="ph ph-users"></i>
+                        <span>Community</span>
+                    </div>
+                    <div class="filter-card">
+                        <i class="ph ph-lightbulb"></i>
+                        <span>Tips & Tricks</span>
+                    </div>
+                    <div class="filter-card">
+                        <i class="ph ph-smiley"></i>
+                        <span>Memes</span>
+                    </div>
+                </div>
+                <section class="threads">
+                    <div class="thread-card">
+                        <img class="thread-thumb" src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=400&h=300&fit=crop" alt="Video editing workspace">
+                        <div class="thread-info">
+                            <div class="thread-title">How to edit videos for social media?</div>
+                            <div class="thread-meta">
+                                <span><i class="ph ph-user"></i> @alex</span>
+                                <span><i class="ph ph-clock"></i> 2h ago</span>
+                                <span><i class="ph ph-chat-circle"></i> 14 replies</span>
+                            </div>
+                            <div class="thread-desc">Share your favorite editing tips and tools for creating engaging video threads!</div>
+                        </div>
+                    </div>
+                    <div class="thread-card">
+                        <img class="thread-thumb" src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?w=400&h=300&fit=crop" alt="Camera equipment">
+                        <div class="thread-info">
+                            <div class="thread-title">Best cameras for vlogging in 2025</div>
+                            <div class="thread-meta">
+                                <span><i class="ph ph-user"></i> @jane</span>
+                                <span><i class="ph ph-clock"></i> 1h ago</span>
+                                <span><i class="ph ph-chat-circle"></i> 8 replies</span>
+                            </div>
+                            <div class="thread-desc">Discuss the latest camera tech and what makes a great vlogging setup for creators.</div>
+                        </div>
+                    </div>
+                    <div class="thread-card">
+                        <img class="thread-thumb" src="https://images.unsplash.com/photo-1611162617474-5b21e879e113?w=400&h=300&fit=crop" alt="Fun video content">
+                        <div class="thread-info">
+                            <div class="thread-title">Show your favorite video meme!</div>
+                            <div class="thread-meta">
+                                <span><i class="ph ph-user"></i> @memequeen</span>
+                                <span><i class="ph ph-clock"></i> 10m ago</span>
+                                <span><i class="ph ph-chat-circle"></i> 22 replies</span>
+                            </div>
+                            <div class="thread-desc">Post and react to the funniest video memes trending right now.</div>
+                        </div>
+                    </div>
+                </section>
+            </main>
         </div>
-    </nav>
-    <div>
-        <div class="sidebar"> <!-- Todo have to change this to hyperlinks-->
-            <ul>
-                <li><a>Home</a></li>
-                <li><a>Popular</a></li>
-                <li><a>All<a></li>
-            </ul>
-        </div>
-        <div class="main">
-
-        </div>
-        <div class="copyright"></div>
-    </div>
 </body>
 </html>
